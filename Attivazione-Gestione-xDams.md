@@ -1,4 +1,4 @@
-Nella versione 3.0.0 di xDams è disponibile la gestione degli utenti su database extraway
+Nella versione 3.0.0 (febbraio 2015) di xDams è disponibile la gestione degli utenti su database extraway
 Per abilitarla è necessario modificare all'interno del file xDams/WEB-INF/spring/security/securityCustom.xml 
 
 da: 

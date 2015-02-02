@@ -17,4 +17,17 @@ a:
         <b:property name="allowAutoLogin" value="false"/>
         <b:property name="loadUserType" value="xDams-xway"/>
         <b:property name="archiveXWAY" ref="archiveXWAY"/>
+    </b:bean> 
+
+La proprietà "**archiveXWAY**" si riferisce al bean configurato in: 
+
+    <b:bean id="archiveXWAY" class="org.xdams.user.bean.Archive">
+        <b:property name="alias" value="xDamsUsers"/>
+        <b:property name="host" value="127.0.0.1"/>
+        <b:property name="pne" value="user"/>
+        <b:property name="port" value="-1"/>
     </b:bean>
+
+che può essere modificato a seconda dell'installazione.
+
+
